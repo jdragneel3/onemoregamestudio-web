@@ -1,37 +1,93 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>One More Game Studio</title>
-<meta name="description" content="One More Game Studio (UnJuegoMas) — indie mobile games. Makers of Sno-Way Out.">
-<style>
-  html,body{height:100%;margin:0}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(180deg,#0f2a4a,#1d4f7a 60%,#e8f3fb);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center}
-  main{padding:32px 24px;max-width:520px}
-  h1{font-size:2.2rem;margin:0 0 8px;letter-spacing:.5px}
-  p{font-size:1.05rem;line-height:1.5;margin:8px 0;opacity:.95}
-  .game{margin:28px 0;padding:22px;border-radius:18px;background:rgba(255,255,255,.12)}
-  .game h2{margin:0 0 6px;font-size:1.5rem}
-  a.btn{display:inline-block;margin-top:14px;padding:12px 26px;border-radius:999px;background:#ffd23f;color:#12304f;font-weight:700;text-decoration:none}
-  a{color:#fff}
-  footer{margin-top:26px;font-size:.9rem;opacity:.85}
-</style>
+<title>One More Game Studio – Juegos móviles para echar una partida más</title>
+<meta name="description" content="One More Game Studio (UnJuegoMas): estudio independiente de juegos móviles. Creadores de Sno-Way Out. Indie mobile game studio, makers of Sno-Way Out.">
+<meta name="theme-color" content="#050b22">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://onemoregamestudio.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="One More Game Studio">
+<meta property="og:title" content="One More Game Studio">
+<meta property="og:description" content="Indie mobile games. Makers of Sno-Way Out.">
+<meta property="og:image" content="https://onemoregamestudio.com/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/Fredoka.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<main>
-  <h1>One More Game Studio</h1>
-  <p>UnJuegoMas · indie mobile games</p>
-  <div class="game">
-    <h2>Sno-Way Out</h2>
-    <p>Ski downhill, dodge the trees and escape the yeti.<br>Esquía, esquiva los árboles y escapa del yeti.</p>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.unjuegomas.snowayout">Get it on Google Play</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="One More Game Studio"><span class="mark" aria-hidden="true">+1</span><span>One More Game Studio</span></a>
+    <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
   </div>
-  <footer>
-    <a href="https://snowayout.onemoregamestudio.com/privacidad.html">Privacy</a> ·
-    <a href="https://snowayout.onemoregamestudio.com/terminos.html">Terms</a> ·
-    <a href="mailto:hello@onemoregamestudio.com">hello@onemoregamestudio.com</a>
-  </footer>
+</header>
+<main>
+<section class="hero">
+  <canvas aria-hidden="true"></canvas>
+  <div class="hero-copy">
+    <p class="kicker" data-en="Indie mobile game studio">Estudio independiente de juegos móviles</p>
+    <h1 data-en="Just <em>one more</em> game.">Solo <em>una partida</em> más.</h1>
+    <p class="sub" data-en="We make mobile games that are easy to pick up and hard to put down.">Hacemos juegos móviles fáciles de empezar y difíciles de soltar.</p>
+    <div class="row">
+      <a class="btn" href="#juegos" data-en="Our games">Nuestros juegos</a>
+      <a class="btn btn-ghost" href="#contacto" data-en="Contact">Contacto</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="juegos" aria-labelledby="games-h">
+  <span class="eyebrow rv" data-en="Our games">Nuestros juegos</span>
+  <h2 id="games-h" class="rv" data-en="Out now">Ya disponible</h2>
+  <p class="lead rv" data-en="Our first game is live on Google Play.">Nuestro primer juego ya está en Google Play.</p>
+  <article class="game rv">
+    <div class="info">
+      <img class="logo" src="assets/img/logo.webp" alt="Sno-Way Out" width="720" height="330">
+      <p data-en="Ski downhill with one finger, dodge everything on the slope and don't let the yeti catch you. Daily challenge, versus mode and outfits to collect.">Esquía monte abajo con un dedo, esquiva todo lo que hay en la pista y no dejes que el yeti te alcance. Reto diario, modo versus y trajes para coleccionar.</p>
+      <div class="row">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.unjuegomas.snowayout" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14.5-8.5a1 1 0 0 0 0-1.72L6.5 2.64A1 1 0 0 0 5 3.5z"/></svg><span><small data-en="Get it on">Disponible en</small>Google Play</span></a>
+        <a class="btn btn-ghost" href="https://snowayout.onemoregamestudio.com/" data-href-en="https://snowayout.onemoregamestudio.com/en/index.html" data-en="Game website">Web del juego</a>
+      </div>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <img src="assets/img/v14-02.webp" alt="" width="540" height="960" loading="lazy">
+      <img src="assets/img/v14-09.webp" alt="" width="540" height="960" loading="lazy">
+      <img src="assets/img/v14-07.webp" alt="" width="540" height="960" loading="lazy">
+    </div>
+  </article>
+</section>
+
+<section class="wrap" aria-labelledby="how-h">
+  <span class="eyebrow rv" data-en="How we work">Cómo trabajamos</span>
+  <h2 id="how-h" class="rv" data-en="Small studio, big care">Estudio pequeño, mucho mimo</h2>
+  <div class="pillars">
+    <div class="pillar rv"><b aria-hidden="true">01</b><h3 data-en="One finger is enough">Con un dedo basta</h3><p data-en="Games you understand in seconds and can play anywhere.">Juegos que se entienden en segundos y se juegan en cualquier parte.</p></div>
+    <div class="pillar rv"><b aria-hidden="true">02</b><h3 data-en="Short runs">Partidas cortas</h3><p data-en="A couple of minutes is all it takes. Then you'll want another.">Un par de minutos bastan. Luego querrás otra.</p></div>
+    <div class="pillar rv"><b aria-hidden="true">03</b><h3 data-en="Fair to players">Justos con el jugador</h3><p data-en="Free to play, no account needed, and ads that never get in the way of the fun.">Gratis, sin cuenta y con anuncios que no estorban a la diversión.</p></div>
+  </div>
+</section>
+
+<section class="wrap contact" id="contacto" aria-labelledby="contact-h">
+  <span class="eyebrow rv" data-en="Contact">Contacto</span>
+  <h2 id="contact-h" class="rv" data-en="Say hello">Escríbenos</h2>
+  <p class="lead rv" data-en="Feedback, press or business: we read everything.">Comentarios, prensa o negocios: lo leemos todo.</p>
+  <a class="mail rv" href="mailto:hello@onemoregamestudio.com">hello@onemoregamestudio.com</a>
+</section>
 </main>
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="Enlaces">
+      <a href="https://snowayout.onemoregamestudio.com/">Sno-Way Out</a>
+      <a href="https://snowayout.onemoregamestudio.com/privacidad.html" data-href-en="https://snowayout.onemoregamestudio.com/en/privacy.html" data-en="Privacy">Privacidad</a>
+      <a href="https://snowayout.onemoregamestudio.com/terminos.html" data-href-en="https://snowayout.onemoregamestudio.com/en/terms.html" data-en="Terms">Términos</a>
+    </nav>
+    <p>One More Game Studio · UnJuegoMas · © 2026</p>
+  </div>
+</footer>
+<script type="module" src="assets/site.js"></script>
 </body>
 </html>
